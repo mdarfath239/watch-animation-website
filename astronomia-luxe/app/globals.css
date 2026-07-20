@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #060606;
+  --color-off-white: #EDE8E0;
+  --color-rose-gold: #C9A05C;
+  --color-rose-gold-dim: rgba(201, 160, 92, 0.6);
+  --color-text-primary: rgba(237, 232, 224, 0.92);
+  --color-text-secondary: rgba(237, 232, 224, 0.55);
+  --color-text-dim: rgba(237, 232, 224, 0.35);
+  
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+:root {
+  --bg: var(--color-bg);
+  --off-white: var(--color-off-white);
+  --rose-gold: var(--color-rose-gold);
+  --rose-gold-dim: var(--color-rose-gold-dim);
+  --text-primary: var(--color-text-primary);
+  --text-secondary: var(--color-text-secondary);
+  --text-dim: var(--color-text-dim);
+  --ease-luxury: cubic-bezier(0.25, 0.1, 0.15, 1.0);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: 'DM Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(201, 160, 92, 0.25);
+  color: var(--off-white);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 2px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--rose-gold-dim);
+}
+
+/* Typography */
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+
+.label-upper {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--rose-gold);
+}
+
+/* Rose gold rule */
+.rg-rule {
+  width: 3rem;
+  height: 1px;
+  background: var(--rose-gold);
+  display: block;
+}
+
+/* Hairline */
+.hairline {
+  border-top: 1px solid rgba(237, 232, 224, 0.08);
+}
+
+/* Overlay fade utility */
+.overlay-fade {
+  transition: opacity 0.4s var(--ease-luxury);
+}
+
+@keyframes scrollDrop {
+  0% { transform: translateY(-100%); }
+  60% { transform: translateY(250%); }
+  100% { transform: translateY(250%); }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
