@@ -5,6 +5,7 @@ import CraftsmanshipSection from './components/CraftsmanshipSection'
 import GallerySection from './components/GallerySection'
 import ReserveSection from './components/ReserveSection'
 import Footer from './components/Footer'
+import PerspectivesSection from './components/PerspectivesSection'
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <Navigation />
       <HeroCanvas />
       <MacroBand />
+      <PerspectivesSection />
       <CraftsmanshipSection />
       <GallerySection />
       <ReserveSection />
