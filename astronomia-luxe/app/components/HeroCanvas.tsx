@@ -10,14 +10,6 @@ const FRAME_PATH = (n: number) =>
 // Narrative overlays: [startPct, endPct, label, title, body, side]
 const OVERLAYS = [
   {
-    start: 0,
-    end: 20,
-    label: 'Ref. AL-01 · 18k Rose Gold',
-    title: 'Astronomia\nLuxe',
-    body: 'Time, laid bare.',
-    side: 'center' as const,
-  },
-  {
     start: 20,
     end: 45,
     label: 'Perpetual Calendar · Moonphase',
