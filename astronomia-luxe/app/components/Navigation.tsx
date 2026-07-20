@@ -23,7 +23,7 @@ export default function Navigation() {
     <header
       className="fixed top-0 left-0 right-0 z-50 transition-all duration-700"
       style={{
-        background: scrolled ? 'rgba(6,6,6,0.88)' : 'transparent',
+        background: 'transparent',
         backdropFilter: scrolled ? 'blur(12px)' : 'none',
         borderBottom: scrolled ? '1px solid rgba(237,232,224,0.06)' : '1px solid transparent',
       }}
